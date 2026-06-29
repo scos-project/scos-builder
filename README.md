@@ -107,6 +107,18 @@ SCOS-Builder/
 5. Wait for the build process to finish.
 6. Use the generated SCOS ISO in a virtual machine or on supported hardware.
 
+## Creating a bootable USB
+
+When creating a bootable USB from a SCOS ISO, do not enable Windows installation customization options.
+
+If your USB creation tool shows options such as removing Windows requirements, creating a local account automatically, disabling data collection, changing regional settings, or modifying setup behavior, leave all of those options unchecked.
+
+SCOS already includes its own unattended setup configuration and installation flow.
+
+Enabling extra Windows customization options may overwrite or conflict with SCOS setup files and can cause the SCOS installation to fail or behave incorrectly.
+
+For SCOS ISOs, create the bootable USB using the ISO as-is.
+
 ## Output
 
 SCOS Builder creates a temporary build folder in the selected output folder.
