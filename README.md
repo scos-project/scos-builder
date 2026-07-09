@@ -94,8 +94,7 @@ SCOS-Builder/
       ├─ SCOSBuilder.exe
       ├─ SCOSBuilder.dll
       ├─ SCOSBuilder.deps.json
-      ├─ SCOSBuilder.runtimeconfig.json
-      └─ other required DLL files
+      └─ SCOSBuilder.runtimeconfig.json
 ```
 
 ## How to use
