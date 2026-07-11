@@ -6,10 +6,10 @@ SCOS Builder takes a Windows ISO, downloads the official SCOS Build Package from
 
 ## Current version
 
-* SCOS Builder: `v0.1.2`
+* SCOS Builder: `v0.1.3`
 * Supported SCOS edition: `Standard`
 * Build package source: official SCOS Build Package repository
-* Build package version tested: `v0.3.6.4`
+* Build package version tested: `v0.3.6.5`
 
 ## What SCOS Builder does
 
@@ -45,7 +45,7 @@ During Windows ADK installation, select only:
 [x] Deployment Tools
 ```
 
-The other ADK components are not required for SCOS Builder `v0.1.2`.
+The other ADK components are not required for SCOS Builder `v0.1.3`.
 
 After installation, SCOS Builder will try to find `oscdimg.exe` automatically from the Windows ADK installation folder.
 
@@ -90,7 +90,7 @@ Keep all release files together in the same folder.
 SCOS-Builder/
 ├─ README.md
 └─ release/
-   └─ v0.1.2/
+   └─ v0.1.3/
       ├─ SCOSBuilder.exe
       ├─ SCOSBuilder.dll
       ├─ SCOSBuilder.deps.json
