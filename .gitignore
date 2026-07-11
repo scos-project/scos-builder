@@ -5,3 +5,4 @@ win-x64/
 *.user
 *.suo
 *.cache
+versions/
